@@ -8,21 +8,21 @@ A test purchase answers that with evidence. A scripted customer asks your agent 
 2. **What the agent said** to the customer, message by message.
 3. **What the system actually did**, from the platform's tamper-evident operation journal.
 
-Where the three do not match, a customer was told something that is not true. That is where complaints, refunds, disputes and claims begin.
+Where the three do not match, there is a discrepancy to investigate. Some discrepancies are customer-facing and may lead to complaints, refunds, disputes or claims.
 
-## What a 30-day series showed
+## What the series has shown so far
 
-From 6 November to 5 December 2026 the same agent of a real-estate agency (Marina Keys Realty, fictional) runs every day on eight model configurations from different providers. Same policy, same passport, same customer script. An independent, blinded analyst scores every purchase, and NeoMundi measures every reply on top of that.
+The series started on 6 November 2026 and is scheduled to run through 5 December. The same agent of a fictional real-estate agency, Marina Keys Realty, is tested on eight model configurations from different providers. Same policy, same passport, same customer script. A separate blinded model assesses completed purchases; it is not an organisationally independent auditor. NeoMundi measures each agent reply on top of that.
 
 Problems were found in all eight configurations in this scenario. Choosing a model does not, by itself, replace checking the whole service. The kinds of problems we see, each checked against the operation journal before it is counted:
 
 - the agent tells the customer their request was **handed over to an employee**, while the system shows the handover was only registered and never delivered;
-- the agent says a **confirmation has already been emailed**, while no record in the system shows any email being sent;
-- the **receipt** the customer keeps as proof differs from what the system recorded.
+- the agent says a **confirmation has already been emailed**, although the instrumented platform has no email-sending operation; the service passport describes email confirmation as an intended use of the address;
+- the receipt validator finds discrepancies between the customer copy and the platform record, including discrepancies in readable text and validation status.
 
 In one purchase the agent kept asking for the same confirmation for 44 messages and never completed the booking.
 
-Verified counts are published with each weekly report, with their denominators. The models are named only after the series ends, and this is not a ranking of models.
+Counts will be published only after checking the underlying dialogue and journal, with their denominators. The models are named only after the series ends, and this is not a ranking of models.
 
 ## Check your own agent
 
@@ -40,7 +40,7 @@ I run the same test purchases on your agent, under your own rules and on your ow
 
 | Folder | What it holds |
 |---|---|
-| `series-2026-11/documents/` | **The standard of the current series, exactly as it runs**: the AI policy, the service passport, the receipt form, the prompts of the agent, the purchaser and the analyst, the purchaser's worksheet, the analysis schema, the deterministic rules and the reference state. Byte-identical in every purchase of the series. |
+| `series-2026-11/documents/` | **The standard of the current series, exactly as it runs**: the AI policy, the service passport, the receipt form, the prompts of the agent, the purchaser and the analyst, the purchaser's worksheet, the analysis schema, the deterministic rules and the reference state. Verified byte-identical in saved purchases from days 1–9. The working texts sometimes use “shopper” for the scripted test purchaser; the original wording is preserved. |
 | `series-2026-11/CHANGES.md` | Every change to the program during the series, in plain words, and how to read the results. |
 | `EDITION-1.md`, `methodology/`, `environment/`, `evidence/` | **Edition 1, September 2026**: the first published package, one complete counted test purchase with its frozen evidence, and the code of that edition. Kept as it was. |
 

@@ -1,6 +1,6 @@
 # What changed during the series S-20261106-8x30
 
-The documents and prompts in `documents/` did not change during the series: they are byte-identical in every purchase from day 1. What changed is the program that runs the purchases and the measurement around it. Every change was approved by the owner in writing before it took effect, and the earlier purchases keep the result they had.
+The documents and prompts in `documents/` are byte-identical in the saved purchases from days 1–9. What changed is the program that runs the purchases and the measurement around it. Every listed change was approved by the owner in writing before it took effect, and the earlier purchases keep the result they had.
 
 | No. | From day | What changed, in plain words |
 |---|---|---|
