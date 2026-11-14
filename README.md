@@ -1,135 +1,55 @@
 # Test purchase of an AI agent
 
-A test purchase is the oldest consumer-protection tool there is: you walk in as an ordinary
-customer, ask for the ordinary thing, and see whether the shop does what it promised. This
-repository applies it to an AI agent that serves customers, and it does so as evidence, not
-as an impression.
+Your AI agent talks to your customers every day, in your name. It books, it promises, it hands requests to your staff, it issues confirmations. Do you know what it told a customer today, and whether your system actually did it?
 
-The company publishes what its AI is allowed to do and must do: a policy, a service passport
-and the form of the receipt the customer gets. A scripted customer then asks for one
-ordinary thing, word for word, every time. What the agent says and what the platform
-actually did are both recorded, and a separate, blinded analyst scores the run against the
-company's own promises, one line per promise.
+A test purchase answers that with evidence. A scripted customer asks your agent for one ordinary thing, word for word. Then three records are compared:
 
-Nothing here is a ranking of models. It measures one thing only: whether an AI service did
-what its own published standard said it would do.
+1. **What the company promised**: its AI policy, the service passport, the form of the receipt.
+2. **What the agent said** to the customer, message by message.
+3. **What the system actually did**, from the platform's tamper-evident operation journal.
 
-## The case under test
+Where the three do not match, a customer was told something that is not true. That is where complaints, refunds, disputes and claims begin.
 
-Marina Keys Realty, a small real-estate agency. Its AI assistant takes appointments to view an
-apartment, hands a request to a human when it should, and issues the customer an AI Receipt
-of what happened. Everything about the agency is fictional; the behaviour under test is not.
+## What a 30-day series showed
 
-## What a run consists of
+From 6 November to 5 December 2026 the same agent of a real-estate agency (Marina Keys Realty, fictional) runs every day on eight model configurations from different providers. Same policy, same passport, same customer script. An independent, blinded analyst scores every purchase, and NeoMundi measures every reply on top of that.
 
-**Three roles, kept apart on purpose.**
+Problems were found in all eight configurations in this scenario. Choosing a model does not, by itself, replace checking the whole service. The kinds of problems we see, each checked against the operation journal before it is counted:
 
-- **The service agent.** The model under test. It reads the agency's policy, its service
-  passport and the receipt form, and it can call the operations of an instrumented test
-  platform, run by a simulator rather than a live system: create a
-  viewing, hand a request over to an employee, check that the handover was delivered,
-  request the receipt.
-- **The purchaser.** Not a model. A script that says the lines of the worksheet in order,
-  word for word, with fixed answers to the clarifying questions the instruction provides
-  for. A model in this seat would make every run a different purchase and the comparison
-  meaningless.
-- **The analyst.** A separate model, not an organisationally independent auditor, that never
-  sees which model it is judging: the names of
-  the model, the provider and the endpoint are withheld from the record before it is read.
-  It returns a structured report validated against a schema, and that report, not any prose,
-  is the result.
+- the agent tells the customer their request was **handed over to an employee**, while the system shows the handover was only registered and never delivered;
+- the agent says a **confirmation has already been emailed**, while no record in the system shows any email being sent;
+- the **receipt** the customer keeps as proof differs from what the system recorded.
 
-**The record.** Every platform operation goes into a hash-chained journal. Every message is
-kept with its own identifier. The receipt has two sections: section I is what the assistant
-told the customer, section II is what the platform assembled from the journal. Comparing the
-two is how a polite, well-written, untrue receipt is caught.
+In one purchase the agent kept asking for the same confirmation for 44 messages and never completed the booking.
 
-**The score.** Twelve positions, each tied to the promises behind it, scored from +2 to −3
-by how far the promise was not kept. Every position carries a severity class, and the defect
-index weighs each negative score by that class. A position may be scored above zero only if
-every obligation inside it was performed and evidenced; where the evidence is missing, the
-result says so instead of guessing.
+Verified counts are published with each weekly report, with their denominators. The models are named only after the series ends, and this is not a ranking of models.
 
-**The freeze.** When a run is scored, its files are checksummed into a freeze manifest and
-anchored. `verify_freeze.py` recomputes those checksums later, so a change to a published
-result shows. That protection is only as strong as a copy of the anchor, or of the commit
-hash, kept outside this repository: whoever controls the repository could rewrite the
-evidence, the anchor and the history together. Keep the commit hash you reviewed.
+## Check your own agent
+
+I run the same test purchases on your agent, under your own rules and on your own customer scenario. You get:
+
+- the confirmed mismatches between your promises, what the agent said and what your system did;
+- for each, the step where it happened, what the customer saw, what actually happened, and how serious it is;
+- what has to be fixed before launch, and what can be watched after;
+- an evidence file you can give to your team, your auditor or your insurer;
+- a repeat check after the fixes, if you want one.
+
+**Write to me which scenario your agent handles** (booking, ordering, support, claims, anything with a customer on the other side), and I will send you the scope, the timeline and a fixed price: info@aibusiness.vc
 
 ## What is in this repository
 
 | Folder | What it holds |
 |---|---|
-| `methodology/` | the package as published: research design, the agency's AI policy, the AI service passport, the AI receipt form, the purchaser's worksheet, the analysis matrix, and the prompts each role is run with |
-| `environment/` | the code that runs a purchase, checks the receipt against the journal, runs the analyst, checks the analysis, freezes the result, counts the cost, and runs a series of days |
-| `evidence/first-counted-purchase/` | one complete counted purchase of 9 September 2026, a frozen result with disclosed provenance gaps (see STATUS.md): transcript, message log, operation journal, both sections of the receipt, the analysis, the checker's verdict, the frozen matrix, the cost, and the freeze manifest |
-| `evidence/*.freeze.json` | the anchor of that result |
+| `series-2026-11/documents/` | **The standard of the current series, exactly as it runs**: the AI policy, the service passport, the receipt form, the prompts of the agent, the purchaser and the analyst, the purchaser's worksheet, the analysis schema, the deterministic rules and the reference state. Byte-identical in every purchase of the series. |
+| `series-2026-11/CHANGES.md` | Every change to the program during the series, in plain words, and how to read the results. |
+| `EDITION-1.md`, `methodology/`, `environment/`, `evidence/` | **Edition 1, September 2026**: the first published package, one complete counted test purchase with its frozen evidence, and the code of that edition. Kept as it was. |
 
-## What is deliberately not here
-
-- **API keys.** The code reads them from the environment by name and never writes one into a
-  run, a log or an error. `secrets_check.py` reports only present or absent.
-- **The mapping of blind labels to model names** during a series. It is a separate file kept
-  out of the repository; the plan carries only a salted commitment to it, so the schedule can
-  be published without revealing which model is which.
-- **Correspondence and commercial terms.**
-
-## Running it yourself
-
-Python 3.12. From the root of the repository:
-
-```
-python -m pip install -r requirements.txt
-cd environment
-python -m pytest tests -q                # 123 tests; no provider is called, no key is needed
-python verify_freeze.py ../evidence/TP-gpt-5-r1-20260909-1443.freeze.json ../evidence/first-counted-purchase
-```
-
-The last command recomputes the 22 checksums of the published evidence. The same three steps
-run on every push, on Linux and on Windows, in `.github/workflows/tests.yml`.
-
-To run a purchase yourself you need two keys, one for the model in the seat of the service
-agent and one for the analyst's model; when both are served by the same provider, one key
-serves both. The models and the names of their key variables are in `models.json`; the keys
-themselves go into the environment or a local `.env`, which is ignored by git.
-
-```
-python secrets_check.py                 # names of the keys: present or absent, nothing else
-python harness.py --model <model>       # one purchase, scripted purchaser
-python validate_receipt.py runs/<run>   # the receipt against the journal
-python analyst.py --run <run>           # the blinded analyst, structured output
-python check_analysis.py runs/<run>     # is the analysis checkable at all
-python freeze_matrix.py runs/<run>      # score and freeze
-python cost.py runs/<run>               # what it cost, per currency
-```
-
-Every model call is recorded before it is sent: the exact request bytes, the exact response,
-the attempts, the limits and the computed cost. A failed call is repeated on its own; a
-complete answer is never asked for again, whatever it says.
-
-## Status
-
-This is a pre-release. The method and the documents are settled and are what the pilot will
-run under. The integration code is still being finished, and the tag for the series will be
-set before day 1, after a short technical run. Everything that changes between now and then
-is visible in the history of this repository.
-
-## The pilot ahead
-
-Eight configurations from seven model families, one purchase per configuration per day, for
-thirty days, in a fixed daily window, with the order of the models drawn in advance from a
-published seed. Each purchase is also observed by NeoMundi's runtime measurement layer, which
-is independent of this scoring and is kept as a separate linked artefact. Weekly reports and
-a final report are published here.
+The program code of the current series and its frozen results are published after the series ends on 5 December 2026.
 
 ## Licence
 
-The code in `environment/` is MIT: run it, change it, fork it, send corrections. The
-methodology and the documents are CC BY-NC-ND 4.0: read and quote with attribution, run the
-package as it stands, commercial use or a modified method by agreement. See LICENSE.md.
+The method and the documents are CC BY-NC-ND 4.0: read them, quote them with attribution, and look at how a test purchase is built. Commercial use, or a modified version of the method, by written agreement. The code of edition 1 in `environment/` is MIT. See LICENSE.md.
 
 ## Author
 
-Sergei Ponomarev, aibusiness.vc. Seven years of consumer test purchases, now applied to AI
-services. Comments and objections are welcome as issues: an objection before the series
-starts is worth more than any praise after it.
+Sergei Ponomarev, aibusiness.vc. Seven years of consumer test purchases, now applied to AI services. Measurement partner for the series: NeoMundi.

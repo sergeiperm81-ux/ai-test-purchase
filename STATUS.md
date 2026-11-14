@@ -1,3 +1,5 @@
+> This is the status of **edition 1**, as written on 29 September 2026. The current series is described in README.md and `series-2026-11/`.
+
 # Status, 29 September 2026
 
 Nothing here is a result of the pilot. Every round so far is diagnostic and not counted: one

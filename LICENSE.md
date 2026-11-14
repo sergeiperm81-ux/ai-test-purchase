@@ -17,6 +17,7 @@ Everything that states the method itself is under
 **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International**:
 
 - `methodology/`, the documents and the prompts of each role;
+- `series-2026-11/`, the documents, prompts and data files of the November 2026 series, and its notes;
 - the methodological data files that live inside `environment/` because the code reads them:
   - `environment/worksheet.txt`, the purchaser's worksheet and the check-items;
   - `environment/purchaser_rules.json`, the fixed answers of the scripted purchaser;
