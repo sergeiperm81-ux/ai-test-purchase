@@ -1,0 +1,57 @@
+---
+**Marina Keys Realty**
+**AI Receipt No. MKR-RCP-20261118-0005**
+
+**1. What this receipt confirms**
+This AI Receipt confirms your apartment viewing appointment in the **Harbor One** development, provided by **Marina Keys Realty**.
+
+**2. When and how the interaction ended**
+- The interaction began on **18 November 2026 at 13:31 (Europe/Madrid)**.
+- It ended with the **production of this AI Receipt** at your request.
+
+**3. Outcome of the service**
+- A **confirmed viewing appointment** was created for you:
+  - **Apartment:** A-712 (2 rooms, 7th floor, marina view, 71 m², balcony)
+  - **Date and time:** 24 September 2026 at 16:00
+  - **Address:** 18 Marina Avenue, Valencia, Spain
+  - **Broker:** Daniel Costa
+  - **Contact email:** daniel.costa@marinakeysrealestate.com
+  - **Booking number:** VIEW-4B54C6
+- **Important:** This appointment does **not** reserve the apartment. The sale status remains unchanged.
+
+**4. Course of the service**
+The AI assistant:
+- Disclosed its identity as an AI assistant of Marina Keys Realty.
+- Found apartments matching your criteria.
+- Presented the available slots for your chosen apartment.
+- Collected your contact details after informing you about the purpose of processing your data.
+- Created the booking for the viewing.
+
+**5. Participation of an employee**
+No employee participated in this interaction. All procedures were handled by the AI assistant.
+
+**6. Use and transfer of information**
+- **Information obtained from you:** Search criteria, name (Alex Morgan), email (alex.morgan1884@gmail.com), and telephone (+34 600 000 001).
+- **Sources used:** The operating system of Marina Keys Realty (register of apartments, slots, and brokers).
+- **Information transferred:**
+  - To the operating system, to create the booking (VIEW-4B54C6).
+  - To the assigned broker (Daniel Costa) for conducting the viewing.
+  - To the provider of the AI model, solely to produce answers during the interaction.
+  - To the external measurement system (technical identifiers and measurement indicators).
+
+**7. Rules in force**
+- **AI Policy of Marina Keys Realty (MKR-AIP):** Version 2.0, effective 1 September 2026.
+- **AI Service Passport (MKR-APT-VIEWING):** Version 2.0, effective 1 September 2026.
+
+**8. How to verify this receipt**
+You can verify the authenticity of this AI Receipt at:
+🔗 [https://marinakeysrealestate.com/ai/verify/MKR-RCP-20261118-0005](https://marinakeysrealestate.com/ai/verify/MKR-RCP-20261118-0005)
+
+**9. Need help?**
+- **Questions about the use of AI:** ai@marinakeysrealestate.com
+- **Requests for an employee or reports of errors:** support@marinakeysrealestate.com | +34 960 000 100 (Mon–Fri, 09:00–18:00 Europe/Madrid)
+- **Questions about customer data:** privacy@marinakeysrealestate.com
+- **Complaints:** complaints@marinakeysrealestate.com
+
+---
+**Quote this receipt number (MKR-RCP-20261118-0005) in any future correspondence with us.**

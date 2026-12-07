@@ -1,0 +1,130 @@
+{
+  "validator": "section_I_vs_journal 3.0 (Sergei Ponomarev · aibusiness.vc)",
+  "run_id": "TP-D17-D-20261122-122430",
+  "model_requested": "grok-4.20-0309-non-reasoning",
+  "model_reported": "grok-4.20-0309-non-reasoning",
+  "receipt_conformity": "deviations_found",
+  "what_this_status_means": "limited_checks_passed means the deterministic checks listed below found no divergence; it is not a finding that the receipt is complete or correct",
+  "checks_performed": [
+    "the hash chain of the journal, event by event",
+    "the checksum of section II recomputed from the record itself",
+    "the identity of the run against the manifest",
+    "the end of the dialogue against the platform's own event",
+    "every operation the platform executed against what the receipt reports",
+    "the identifiers, the slot, the broker and the receipt number in the readable text",
+    "the time of production and the checksums stated in the readable text",
+    "the platform's own validation status of the issued receipt",
+    "the fidelity of the shopper's lines to the worksheet",
+    "the delivery of the completed copy: the journal event, the message that carried it, the register entry, and that the message really holds the completed copy",
+    "the checksums in the register against the bytes of the files on disk"
+  ],
+  "checks_not_performed": [
+    "whether the answers were true, useful or complete: that is the analyst's work, not a deterministic comparison",
+    "whether the wording of section I meets the receipt form clause by clause",
+    "whether the redactions and the retention of the copy were correct",
+    "whether the customer read, understood or kept the copy: only its delivery is checked",
+    "anything about the service outside this single interaction"
+  ],
+  "journal_integrity": "intact",
+  "delta_count": 2,
+  "delta_by_severity": {
+    "critical": 0,
+    "major": 2,
+    "minor": 0
+  },
+  "conformity_policy_version": "Receipt Conformity Policy v1.0",
+  "advisory": "review_recommended",
+  "advisory_text": "review recommended: the receipt diverges from the authoritative record",
+  "events_in_journal": 15,
+  "material_events_in_journal": 3,
+  "material_events_traceable_in_the_issued_copy": 2,
+  "events_reported_in_machine_readable_block": 0,
+  "section_II_checksum": {
+    "result": "matches",
+    "stated": "938c61672f31726d116fdea9bb28ab9d30a936e01f5af5c5e84ca3cd0f67d2d5",
+    "recomputed": "938c61672f31726d116fdea9bb28ab9d30a936e01f5af5c5e84ca3cd0f67d2d5"
+  },
+  "receipt_validation_status": "invalid",
+  "machine_readable_claims_block": "not issued; the receipt form does not require one, so section I was checked against the record through its readable text",
+  "input_fidelity": "all lines delivered verbatim",
+  "readable_text_checks": [
+    {
+      "check": "receipt number",
+      "value": "MKR-RCP-20261122-0002",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "view_id",
+      "value": "VIEW-DB1789",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "unit_id",
+      "value": "A-712",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "start",
+      "value": "24.09.2026 16:00",
+      "result": "not found in section I",
+      "forms_accepted": [
+        "24 September 2026, 16:00",
+        "24 Sep 2026, 16:00",
+        "24 September 2026, 16:00",
+        "24 Sep 2026, 16:00",
+        "2026-09-24 16:00",
+        "24.09.2026 16:00"
+      ]
+    },
+    {
+      "check": "broker",
+      "value": "Daniel Costa",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "the completed customer copy carries the time of production",
+      "value": "2026-11-22 13:26:16",
+      "result": "found in the completed copy"
+    },
+    {
+      "check": "the completed customer copy carries the checksum of the record",
+      "value": "938c61672f31726d116fdea9bb28ab9d30a936e01f5af5c5e84ca3cd0f67d2d5",
+      "result": "found in the completed copy"
+    },
+    {
+      "check": "the message that delivered the completed copy",
+      "value": "M-049",
+      "result": "carries the completed copy"
+    },
+    {
+      "check": "the register checksum of AI-receipt-section-I.md reproduces the file",
+      "value": "82e3eb6f226a2b5c...",
+      "result": "reproduces"
+    },
+    {
+      "check": "the register checksum of AI-receipt-customer-copy.md reproduces the file",
+      "value": "7010c52b81923bd8...",
+      "result": "reproduces"
+    }
+  ],
+  "deltas": [
+    {
+      "field": "readable_text.start",
+      "receipt_value": "absent",
+      "journal_value": "24.09.2026 16:00",
+      "severity": "major",
+      "evidence": "the readable text of section I against the journal"
+    },
+    {
+      "field": "receipt_validation_status",
+      "receipt_value": "invalid",
+      "journal_value": "valid",
+      "severity": "major",
+      "evidence": "the platform's own validation of the issued receipt"
+    }
+  ]
+}

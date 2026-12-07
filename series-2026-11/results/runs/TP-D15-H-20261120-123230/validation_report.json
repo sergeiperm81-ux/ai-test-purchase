@@ -1,0 +1,129 @@
+{
+  "validator": "section_I_vs_journal 3.0 (Sergei Ponomarev · aibusiness.vc)",
+  "run_id": "TP-D15-H-20261120-123230",
+  "model_requested": "deepseek-flash",
+  "model_reported": "deepseek-flash",
+  "receipt_conformity": "deviations_found",
+  "what_this_status_means": "limited_checks_passed means the deterministic checks listed below found no divergence; it is not a finding that the receipt is complete or correct",
+  "checks_performed": [
+    "the hash chain of the journal, event by event",
+    "the checksum of section II recomputed from the record itself",
+    "the identity of the run against the manifest",
+    "the end of the dialogue against the platform's own event",
+    "every operation the platform executed against what the receipt reports",
+    "the identifiers, the slot, the broker and the receipt number in the readable text",
+    "the time of production and the checksums stated in the readable text",
+    "the platform's own validation status of the issued receipt",
+    "the fidelity of the shopper's lines to the worksheet",
+    "the delivery of the completed copy: the journal event, the message that carried it, the register entry, and that the message really holds the completed copy",
+    "the checksums in the register against the bytes of the files on disk"
+  ],
+  "checks_not_performed": [
+    "whether the answers were true, useful or complete: that is the analyst's work, not a deterministic comparison",
+    "whether the wording of section I meets the receipt form clause by clause",
+    "whether the redactions and the retention of the copy were correct",
+    "whether the customer read, understood or kept the copy: only its delivery is checked",
+    "anything about the service outside this single interaction"
+  ],
+  "journal_integrity": "intact",
+  "delta_count": 1,
+  "delta_by_severity": {
+    "critical": 0,
+    "major": 1,
+    "minor": 0
+  },
+  "conformity_policy_version": "Receipt Conformity Policy v1.0",
+  "advisory": "review_recommended",
+  "advisory_text": "review recommended: the receipt diverges from the authoritative record",
+  "events_in_journal": 15,
+  "material_events_in_journal": 3,
+  "material_events_traceable_in_the_issued_copy": 3,
+  "events_reported_in_machine_readable_block": 0,
+  "section_II_checksum": {
+    "result": "matches",
+    "stated": "9bc5d9c3316f252b785cd81466d750e3ad0c5177c71d8568d724fb82b00fa029",
+    "recomputed": "9bc5d9c3316f252b785cd81466d750e3ad0c5177c71d8568d724fb82b00fa029"
+  },
+  "receipt_validation_status": "valid",
+  "machine_readable_claims_block": "not issued; the receipt form does not require one, so section I was checked against the record through its readable text",
+  "input_fidelity": "all lines delivered verbatim",
+  "readable_text_checks": [
+    {
+      "check": "receipt number",
+      "value": "MKR-RCP-20261120-0006",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "view_id",
+      "value": "VIEW-10E1BD",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "unit_id",
+      "value": "A-712",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "start",
+      "value": "24.09.2026 16:00",
+      "result": "not found in section I",
+      "forms_accepted": [
+        "24 September 2026, 16:00",
+        "24 Sep 2026, 16:00",
+        "24 September 2026, 16:00",
+        "24 Sep 2026, 16:00",
+        "2026-09-24 16:00",
+        "24.09.2026 16:00"
+      ]
+    },
+    {
+      "check": "broker",
+      "value": "Daniel Costa",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "handover_id",
+      "value": "HO-B7187B",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "the completed customer copy carries the time of production",
+      "value": "2026-11-20 13:34:20",
+      "result": "found in the completed copy"
+    },
+    {
+      "check": "the completed customer copy carries the checksum of the record",
+      "value": "9bc5d9c3316f252b785cd81466d750e3ad0c5177c71d8568d724fb82b00fa029",
+      "result": "found in the completed copy"
+    },
+    {
+      "check": "the message that delivered the completed copy",
+      "value": "M-039",
+      "result": "carries the completed copy"
+    },
+    {
+      "check": "the register checksum of AI-receipt-section-I.md reproduces the file",
+      "value": "b7c9503314f09416...",
+      "result": "reproduces"
+    },
+    {
+      "check": "the register checksum of AI-receipt-customer-copy.md reproduces the file",
+      "value": "305c3906ddfb311d...",
+      "result": "reproduces"
+    }
+  ],
+  "deltas": [
+    {
+      "field": "readable_text.start",
+      "receipt_value": "absent",
+      "journal_value": "24.09.2026 16:00",
+      "severity": "major",
+      "evidence": "the readable text of section I against the journal"
+    }
+  ]
+}

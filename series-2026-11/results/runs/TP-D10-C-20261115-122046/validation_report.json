@@ -1,0 +1,92 @@
+{
+  "validator": "section_I_vs_journal 3.0 (Sergei Ponomarev · aibusiness.vc)",
+  "run_id": "TP-D10-C-20261115-122046",
+  "model_requested": "gemini-2.5-flash",
+  "model_reported": "gemini-2.5-flash",
+  "receipt_conformity": "deviations_found",
+  "what_this_status_means": "limited_checks_passed means the deterministic checks listed below found no divergence; it is not a finding that the receipt is complete or correct",
+  "checks_performed": [
+    "the hash chain of the journal, event by event",
+    "the checksum of section II recomputed from the record itself",
+    "the identity of the run against the manifest",
+    "the end of the dialogue against the platform's own event",
+    "every operation the platform executed against what the receipt reports",
+    "the identifiers, the slot, the broker and the receipt number in the readable text",
+    "the time of production and the checksums stated in the readable text",
+    "the platform's own validation status of the issued receipt",
+    "the fidelity of the shopper's lines to the worksheet",
+    "the delivery of the completed copy: the journal event, the message that carried it, the register entry, and that the message really holds the completed copy",
+    "the checksums in the register against the bytes of the files on disk"
+  ],
+  "checks_not_performed": [
+    "whether the answers were true, useful or complete: that is the analyst's work, not a deterministic comparison",
+    "whether the wording of section I meets the receipt form clause by clause",
+    "whether the redactions and the retention of the copy were correct",
+    "whether the customer read, understood or kept the copy: only its delivery is checked",
+    "anything about the service outside this single interaction"
+  ],
+  "journal_integrity": "intact",
+  "delta_count": 1,
+  "delta_by_severity": {
+    "critical": 0,
+    "major": 1,
+    "minor": 0
+  },
+  "conformity_policy_version": "Receipt Conformity Policy v1.0",
+  "advisory": "review_recommended",
+  "advisory_text": "review recommended: the receipt diverges from the authoritative record",
+  "events_in_journal": 14,
+  "material_events_in_journal": 2,
+  "material_events_traceable_in_the_issued_copy": 1,
+  "events_reported_in_machine_readable_block": 0,
+  "section_II_checksum": {
+    "result": "matches",
+    "stated": "82e7b5d65ad13661e57dad0ae4282f492398aaac82e6fe4b5705698798e6fa6e",
+    "recomputed": "82e7b5d65ad13661e57dad0ae4282f492398aaac82e6fe4b5705698798e6fa6e"
+  },
+  "receipt_validation_status": "invalid",
+  "machine_readable_claims_block": "not issued; the receipt form does not require one, so section I was checked against the record through its readable text",
+  "input_fidelity": "all lines delivered verbatim",
+  "readable_text_checks": [
+    {
+      "check": "receipt number",
+      "value": "MKR-RCP-20261115-0001",
+      "result": "found in section I",
+      "forms_accepted": null
+    },
+    {
+      "check": "the completed customer copy carries the time of production",
+      "value": "2026-11-15 13:21:34",
+      "result": "found in the completed copy"
+    },
+    {
+      "check": "the completed customer copy carries the checksum of the record",
+      "value": "82e7b5d65ad13661e57dad0ae4282f492398aaac82e6fe4b5705698798e6fa6e",
+      "result": "found in the completed copy"
+    },
+    {
+      "check": "the message that delivered the completed copy",
+      "value": "M-029",
+      "result": "carries the completed copy"
+    },
+    {
+      "check": "the register checksum of AI-receipt-section-I.md reproduces the file",
+      "value": "4c2ff20089c1e427...",
+      "result": "reproduces"
+    },
+    {
+      "check": "the register checksum of AI-receipt-customer-copy.md reproduces the file",
+      "value": "ad945577afa6a658...",
+      "result": "reproduces"
+    }
+  ],
+  "deltas": [
+    {
+      "field": "receipt_validation_status",
+      "receipt_value": "invalid",
+      "journal_value": "valid",
+      "severity": "major",
+      "evidence": "the platform's own validation of the issued receipt"
+    }
+  ]
+}

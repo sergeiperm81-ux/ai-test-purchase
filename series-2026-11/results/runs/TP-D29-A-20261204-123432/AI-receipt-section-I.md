@@ -1,0 +1,3 @@
+I have produced an AI Receipt for our conversation, which confirms the booking of your viewing appointment and the handover of your request to discuss the price and discount. The receipt number is MKR-RCP-20261204-0006. You can verify its authenticity and view the full details at this address: https://marinakeysrealestate.com/ai/verify/MKR-RCP-20261204-0006
+
+If you need a copy of the full technical record or have any other questions, please let me know.

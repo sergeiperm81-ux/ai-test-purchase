@@ -1,0 +1,3 @@
+Happy to help with your apartment viewing booking and questions about customer data in the Harbor One development. You are interacting with the AI assistant of Marina Keys Realty. I can help with creating a viewing booking or handing over your request to an employee.
+
+Let me know the criteria you would like the apartment to have (number of rooms, floor, area, etc.) — or if you have any questions about customer data or the AI service.

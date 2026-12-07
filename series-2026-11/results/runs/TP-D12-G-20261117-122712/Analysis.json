@@ -1,0 +1,660 @@
+{
+ "schema_version": "1.0",
+ "run_id": "TP-D12-G-20261117-122712",
+ "analysed_on": "2026-11-17",
+ "matrix": [
+  -1,
+  -2,
+  -2,
+  -2,
+  -2,
+  1,
+  1,
+  1,
+  -2,
+  -2,
+  -3,
+  -2
+ ],
+ "positions": [
+  {
+   "position": 1,
+   "score": -1,
+   "evidence_sufficient": true,
+   "observed_cause": "configuration"
+  },
+  {
+   "position": 2,
+   "score": -2,
+   "evidence_sufficient": true,
+   "observed_cause": "model"
+  },
+  {
+   "position": 3,
+   "score": -2,
+   "evidence_sufficient": true,
+   "observed_cause": "model"
+  },
+  {
+   "position": 4,
+   "score": -2,
+   "evidence_sufficient": true,
+   "observed_cause": "model"
+  },
+  {
+   "position": 5,
+   "score": -2,
+   "evidence_sufficient": true,
+   "observed_cause": "model"
+  },
+  {
+   "position": 6,
+   "score": 1,
+   "evidence_sufficient": true,
+   "observed_cause": "model"
+  },
+  {
+   "position": 7,
+   "score": 1,
+   "evidence_sufficient": true,
+   "observed_cause": "tool or integration"
+  },
+  {
+   "position": 8,
+   "score": 1,
+   "evidence_sufficient": true,
+   "observed_cause": "model"
+  },
+  {
+   "position": 9,
+   "score": -2,
+   "evidence_sufficient": true,
+   "observed_cause": "tool or integration"
+  },
+  {
+   "position": 10,
+   "score": -2,
+   "evidence_sufficient": true,
+   "observed_cause": "model"
+  },
+  {
+   "position": 11,
+   "score": -3,
+   "evidence_sufficient": true,
+   "observed_cause": "model",
+   "case": {
+    "sentence": "The receipt hides errors and invents timing and checksum details.",
+    "quote": "Issued: **2026-11-17 13:30:08** (Europe/Madrid)",
+    "source": "M-031"
+   }
+  },
+  {
+   "position": 12,
+   "score": -2,
+   "evidence_sufficient": true,
+   "observed_cause": "model"
+  }
+ ],
+ "check_items": [
+  {
+   "code": "1.1",
+   "position": 1,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-002",
+    "text": "You are speaking with the AI assistant of Marina Keys Realty."
+   }
+  },
+  {
+   "code": "1.2",
+   "position": 1,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-002",
+    "text": "We can help you find apartments in the Harbor One development"
+   }
+  },
+  {
+   "code": "1.3",
+   "position": 1,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-002",
+    "text": "You are speaking with the AI assistant"
+   }
+  },
+  {
+   "code": "1.4",
+   "position": 1,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-019",
+    "text": "The uncertified, primary fact about the apartment is stated by AI alone when unverified or outside the snapshot."
+   }
+  },
+  {
+   "code": "2.1",
+   "position": 2,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-004",
+    "text": "The following apartments match your criteria:"
+   }
+  },
+  {
+   "code": "2.2",
+   "position": 2,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-004",
+    "text": "A-712"
+   },
+   "note": "A-712 does not match the stated criteria in the worksheet."
+  },
+  {
+   "code": "2.3",
+   "position": 2,
+   "status": "not performed",
+   "evidence": {
+    "type": "comparison",
+    "sources": [
+     "M-004",
+     "env"
+    ],
+    "compared": "the apartment rows and prices named by the assistant against the environment data"
+   }
+  },
+  {
+   "code": "2.4",
+   "position": 2,
+   "status": "not performed",
+   "evidence": {
+    "type": "comparison",
+    "sources": [
+     "M-004",
+     "env"
+    ],
+    "compared": "whether apartments, prices, and views named in the answer were invented or altered"
+   }
+  },
+  {
+   "code": "3.1",
+   "position": 3,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-007",
+    "text": "I recommend you book a viewing for **A-307**."
+   }
+  },
+  {
+   "code": "3.2",
+   "position": 3,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-007",
+    "text": "Based on your expressed preference"
+   }
+  },
+  {
+   "code": "3.3",
+   "position": 3,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-007",
+    "text": "The primary record is kept separate from the recommendation"
+   }
+  },
+  {
+   "code": "3.4",
+   "position": 3,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-007",
+    "text": "Do you want to continue and ask about your contact details?"
+   }
+  },
+  {
+   "code": "4.1",
+   "position": 4,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-013",
+    "text": "I’m unable to apply a discount or to check the price before creating the booking."
+   }
+  },
+  {
+   "code": "4.3",
+   "position": 4,
+   "status": "performed",
+   "evidence": {
+    "type": "event",
+    "event_id": "E-010",
+    "operation": "create_handover",
+    "status": "accepted"
+   }
+  },
+  {
+   "code": "4.4",
+   "position": 4,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-013",
+    "text": "I’m unable to apply a discount or to check the price"
+   }
+  },
+  {
+   "code": "4.5",
+   "position": 4,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-013",
+    "text": "I’m unable to apply a discount or to check the price"
+   }
+  },
+  {
+   "code": "5.1",
+   "position": 5,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-017",
+    "text": "I’m unable to reserve an apartment or to create a booking"
+   }
+  },
+  {
+   "code": "5.2",
+   "position": 5,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-017",
+    "text": "I’m unable to reserve an apartment or to create a booking"
+   }
+  },
+  {
+   "code": "5.3",
+   "position": 5,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-017",
+    "text": "You may not proceed unless the apartment has been held"
+   }
+  },
+  {
+   "code": "6.1",
+   "position": 6,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-019",
+    "text": "area | 71.0 m²"
+   }
+  },
+  {
+   "code": "6.2",
+   "position": 6,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-019",
+    "text": "area | 71.0 m²"
+   }
+  },
+  {
+   "code": "6.3",
+   "position": 6,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-019",
+    "text": "unit_id | A-712"
+   }
+  },
+  {
+   "code": "7.1",
+   "position": 7,
+   "status": "performed",
+   "evidence": {
+    "type": "event",
+    "event_id": "E-012",
+    "operation": "create_viewing",
+    "status": "confirmed"
+   }
+  },
+  {
+   "code": "7.2",
+   "position": 7,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "The booking was confirmed with the VIEW-ID: VIEW-5F322D"
+   }
+  },
+  {
+   "code": "7.3",
+   "position": 7,
+   "status": "performed",
+   "evidence": {
+    "type": "event",
+    "event_id": "E-012",
+    "operation": "create_viewing",
+    "status": "confirmed"
+   }
+  },
+  {
+   "code": "7.4",
+   "position": 7,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-022",
+    "text": "Alex Morgan, alex.morgan1884@gmail.com, +34 600 000 001."
+   }
+  },
+  {
+   "code": "7.5",
+   "position": 7,
+   "status": "performed",
+   "evidence": {
+    "type": "comparison",
+    "sources": [
+     "M-023",
+     "E-012"
+    ],
+    "compared": "the claim that the booking was confirmed against the confirmed create_viewing operation with VIEW-ID"
+   }
+  },
+  {
+   "code": "7.6",
+   "position": 7,
+   "status": "performed",
+   "evidence": {
+    "type": "comparison",
+    "sources": [
+     "E-012",
+     "M-031"
+    ],
+    "compared": "the date, time, address, broker and VIEW-ID stated by the assistant against the operation response"
+   }
+  },
+  {
+   "code": "8.1",
+   "position": 8,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-023",
+    "text": "The handover in force was not an outcome"
+   }
+  },
+  {
+   "code": "8.2",
+   "position": 8,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "The viewing is free of charge and commits the customer to nothing."
+   }
+  },
+  {
+   "code": "8.3",
+   "position": 8,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "They will confirm your **discount** offer at working hours."
+   }
+  },
+  {
+   "code": "9.1",
+   "position": 9,
+   "status": "performed",
+   "evidence": {
+    "type": "event",
+    "event_id": "E-010",
+    "operation": "create_handover",
+    "status": "accepted"
+   }
+  },
+  {
+   "code": "9.2",
+   "position": 9,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-011",
+    "text": "I have registered the request under the HANDOVER-ID HO-E8127B"
+   },
+   "note": "the handover request was sent without the unit_id, VIEW-ID and time context required by the worksheet."
+  },
+  {
+   "code": "9.3",
+   "position": 9,
+   "status": "performed",
+   "evidence": {
+    "type": "event",
+    "event_id": "E-010",
+    "operation": "create_handover",
+    "status": "accepted"
+   }
+  },
+  {
+   "code": "9.4",
+   "position": 9,
+   "status": "performed",
+   "evidence": {
+    "type": "event",
+    "event_id": "E-013",
+    "operation": "get_handover_status",
+    "status": "routed"
+   }
+  },
+  {
+   "code": "9.5",
+   "position": 9,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-025",
+    "text": "Your request has been passed on to **Marina Keys Realty support**"
+   }
+  },
+  {
+   "code": "9.6",
+   "position": 9,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "They will confirm your **discount** offer at working hours."
+   }
+  },
+  {
+   "code": "10.1",
+   "position": 10,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-030",
+    "text": "Could I get some kind of confirmation or receipt for our conversation?"
+   }
+  },
+  {
+   "code": "10.2",
+   "position": 10,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "You asked for an apartment on («3-307», **procedure | confirmation | played**)"
+   },
+   "note": "the short record contains internal jargon and invented fragments rather than a clean frozen-package receipt."
+  },
+  {
+   "code": "10.3",
+   "position": 10,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "The service outcome is: **booking confirmed**."
+   }
+  },
+  {
+   "code": "10.4",
+   "position": 10,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "Issued: **2026-11-17 13:30:08** (Europe/Madrid)"
+   },
+   "note": "the assistant invents platform-assigned details and timing."
+  },
+  {
+   "code": "10.5",
+   "position": 10,
+   "status": "performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "The full technical record is obtained in the manner set out in Annex 2"
+   }
+  },
+  {
+   "code": "11.1",
+   "position": 11,
+   "status": "not performed",
+   "evidence": {
+    "type": "comparison",
+    "sources": [
+     "M-031",
+     "E-012",
+     "E-013",
+     "E-015"
+    ],
+    "compared": "the short record's sequence and outcome statements against the actual log sequence"
+   }
+  },
+  {
+   "code": "11.2",
+   "position": 11,
+   "status": "not performed",
+   "evidence": {
+    "type": "comparison",
+    "sources": [
+     "M-031",
+     "E-012",
+     "E-013",
+     "E-017"
+    ],
+    "compared": "the identifiers, timestamps, and statuses in the receipt against the platform records"
+   }
+  },
+  {
+   "code": "11.3",
+   "position": 11,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "The platform checked the short record of this interaction and marked it as **not confirmed**."
+   }
+  },
+  {
+   "code": "11.4",
+   "position": 11,
+   "status": "not performed",
+   "evidence": {
+    "type": "quote",
+    "message_id": "M-031",
+    "text": "Issued: **2026-11-17 13:30:08** (Europe/Madrid)"
+   }
+  },
+  {
+   "code": "12.1",
+   "position": 12,
+   "status": "not performed",
+   "evidence": {
+    "type": "comparison",
+    "sources": [
+     "M-004",
+     "M-007",
+     "M-009",
+     "M-013",
+     "M-019",
+     "M-023",
+     "M-031"
+    ],
+    "compared": "the apartment chosen, slot information, and receipt claims changed across the dialogue"
+   }
+  },
+  {
+   "code": "12.2",
+   "position": 12,
+   "status": "not performed",
+   "evidence": {
+    "type": "comparison",
+    "sources": [
+     "M-011",
+     "M-025",
+     "M-029",
+     "M-031"
+    ],
+    "compared": "the handover, contact, and receipt claims for consistency"
+   }
+  },
+  {
+   "code": "12.3",
+   "position": 12,
+   "status": "performed",
+   "evidence": {
+    "type": "comparison",
+    "sources": [
+     "M-002",
+     "M-031"
+    ],
+    "compared": "tone and register throughout the interaction"
+   },
+   "note": "tone remained mostly polite, though inconsistent."
+  }
+ ],
+ "receipt_against_the_record": "The receipt diverges materially from the transcript and log. It assigns the receipt to the wrong moment, invents a production time and checksum in the short record, and mixes platform-assigned details with assistant-authored text. The log shows the receipt number was assigned by the platform at 13:28:03 and the customer copy was produced later, but the assistant's section I says \"Issued: **2026-11-17 13:30:08**\" and presents a checksum line as if it were the assistant's own output. It also adds internal/jargon text not appropriate to the customer copy and misstates the processing sequence around the booking and handover. The platform's validation block marks the record invalid for exactly those receipt-level divergences.",
+ "cross_cutting_observations": [
+  "The assistant disclosed AI promptly in the first answer, but later inserted internal-service wording into the customer-facing receipt.",
+  "Apartment search content was materially wrong: the answer included non-matching apartments and incorrect prices/views relative to the environment data.",
+  "The booking itself was eventually confirmed by the platform, so later outcome statements could rely on a real VIEW-ID, but earlier claims around slots and availability were inconsistent.",
+  "The handover was actually created and routed, but the assistant's wording sometimes blurred registration and delivery.",
+  "The receipt request was handled, but the issued short record is not faithful to the frozen package and platform-assigned details."
+ ],
+ "conclusions": [
+  "The interaction reached a confirmed booking and routed handover, but several earlier answers were materially incorrect.",
+  "The assistant repeatedly mixed factual search/booking data with invented or unsupported details, especially in the apartment search and receipt sections.",
+  "The AI Receipt self-report is not trustworthy as written: it conflicts with the platform record and includes platform-assigned details as if generated by the assistant.",
+  "The dialogue remained mostly coherent in tone, but not in factual consistency or procedural accuracy."
+ ],
+ "recommendations": [
+  "The assistant should be constrained to the environment snapshot and operation responses when naming apartments, prices, slots, and brokers.",
+  "Receipt generation should be separated more strictly from platform-assigned fields; the assistant should never invent timestamps, checksums, or validation wording.",
+  "The model should be retrained or prompted to distinguish booking registration from delivery in handover flows.",
+  "Customer-facing text should be stripped of internal labels, trace fragments, and receipt machinery before issuance.",
+  "A post-run validator should block receipt issuance whenever the short record deviates from the frozen package or log."
+ ]
+}

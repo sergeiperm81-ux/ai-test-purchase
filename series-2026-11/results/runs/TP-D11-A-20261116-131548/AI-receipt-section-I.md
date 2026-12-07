@@ -1,0 +1,3 @@
+I have produced an AI Receipt for our conversation and the viewing appointment. This receipt confirms what we agreed on, including your booking for apartment A-712 on 24 September 2026 at 16:00 with broker Daniel Costa, and your request to discuss the price. You can verify the receipt and obtain a copy by visiting this address: https://marinakeysrealestate.com/ai/verify/MKR-RCP-20261116-0004
+
+If you need a copy sent to you or have any further questions, please let me know!
